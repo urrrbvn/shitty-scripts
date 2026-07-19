@@ -1,0 +1,51 @@
+﻿№;Фамилия;Организация;Дата генерации;Дата окончания;HWID;Серверы;Ядра;Комментарий
+1120;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СИБИРЬ""";10.06.2026;31.07.2026;A4A78919;1;2;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/41283
+1121;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СИБИРЬ""";11.06.2026;31.07.2026;D86EA592;1;2;Запрос временной лицензии https://lk.pangeo-gorizont.ru/#ticket/zoom/41471
+1122;Travinskaya.AA;"ООО ""Атлас""";11.06.2026;11.09.2026;D1C498DA, D4C4E2A4, A7068963;3;6;Запрос временной лицензии для тестирования https://lk.pangeo-gorizont.ru/#ticket/zoom/41459
+1123;Travinskaya.AA;"ООО ""ТРАНСНЕФТЬ-ТРУБОПРОВОДНАЯ СТРОИТЕЛЬНАЯ ДИРЕКЦИЯ""";11.06.2026;31.07.2026;71E0D28A, 8635B263, 1AFBC6ED;3;6;Запрос временных лицензий https://lk.pangeo-gorizont.ru/#ticket/zoom/41399
+1124;Travinskaya.AA;"ОАО ""РЖД"" ГВЦ";15.06.2026;15.07.2026;2518A40E;1;2;Запрос временной лицензии для тестирования сервера https://lk.pangeo-gorizont.ru/#ticket/zoom/41655
+1125;Travinskaya.AA;"ООО ""ТРАНСНЕФТЬ-ДАЛЬНИЙ ВОСТОК""";15.06.2026;31.08.9999;22A2665D;1;2;Запрос временной лицензии https://lk.pangeo-gorizont.ru/#ticket/zoom/41587
+1126;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-УРАЛ""";17.06.2026;31.08.9999;FAA6845F;1;2;Замена хоста https://lk.pangeo-gorizont.ru/#ticket/zoom/41814
+1127;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-УРАЛ""";17.06.2026;31.08.9999;154D3B5E;1;2;Замена лицензии https://lk.pangeo-gorizont.ru/#ticket/zoom/41814
+1128;Travinskaya.AA;"ООО ""ТРАНСНЕФТЬ-ТЕХНОЛОГИИ""";17.06.2026;31.12.2026;D5E0C3D9;3;6;Запрос продления лицензий для тестирования в ЦОД https://lk.pangeo-gorizont.ru/#ticket/zoom/41786
+1129;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СИБИРЬ""";18.06.2026;31.07.2026;D7578FE8;1;2;Запрос временных лицензий https://lk.pangeo-gorizont.ru/#ticket/zoom/41879
+1130;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СИБИРЬ""";19.06.2026;31.08.9999;F57E48B6, 8A947053;2;4;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/42114
+1131;Travinskaya.AA;"ООО ""ТРАНСНЕФТЬ-ДАЛЬНИЙ ВОСТОК""";19.06.2026;31.07.2026;22A2665D, 30486020;4;8;22A2665D - 3 сервера, запрос временной лицензии https://lk.pangeo-gorizont.ru/#ticket/zoom/42101
+1132;Travinskaya.AA;"ООО ""ТРАНСНЕФТЬ-ТРУБОПРОВОДНАЯ СТРОИТЕЛЬНАЯ ДИРЕКЦИЯ""";19.06.2026;31.08.9999;71E0D28A, 8635B263, 1AFBC6ED, 305D796A;4;8;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/42109
+1133;Travinskaya.AA;"АО ""ТОМЗЭЛ""";22.06.2026;22.07.2026;76EDFBD2;1;1;Запрос для обновления на свидетеле https://lk.pangeo-gorizont.ru/#ticket/zoom/42204
+1134;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-ДРУЖБА""";22.06.2026;31.08.9999;8A9B64EC;1;2;Запрос постоянной лицензии https://lk.pangeo-gorizont.ru/#ticket/zoom/42238
+1135;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СЕВЕР""";22.06.2026;31.08.9999;345B03E9;1;2;Запрос лицензии https://lk.pangeo-gorizont.ru/#ticket/zoom/42251
+1136;Travinskaya.AA;"ПАО ""ТРАНСНЕФТЬ""";22.06.2026;31.08.9999;DB10897F, EE65EE45, 634266B2, 24141895, 5B770BC1, 1555F8E3, 7BB58AAF, C524869A, A5D7C681, 3B81EEAE, 52248A6B, 76D480E5, 0717A326, ECDB8FC5, E5E4FE10, CB42A25D, BF7FE3D6, 3310B86E, 5C82EF5E, A8DA337C, 66D5F284, 49F0EA84, 978E9233, B1B9E88B, DC0C0320, 2F703025;27;54;DB10897F (2 шт), запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/42259
+1137;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-ЗАПАДНАЯ СИБИРЬ""";23.06.2026;31.08.9999;8C2BD419;1;2;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/42377
+1138;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СИБИРЬ""";23.06.2026;31.08.9999;D7578FE8;3;6;Запрос постоянной лицензии https://lk.pangeo-gorizont.ru/#ticket/zoom/39716
+1139;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СИБИРЬ""";23.06.2026;31.08.9999;D7578FE8;1;2;Запрос постоянной лицензии https://lk.pangeo-gorizont.ru/#ticket/zoom/41879
+1140;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СИБИРЬ""";23.06.2026;31.08.9999;D7578FE8;1;2;Перевыдача постоянной лицензии https://lk.pangeo-gorizont.ru/#ticket/zoom/42355
+1141;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-УРАЛ""";23.06.2026;31.08.9999;5B88BBF6;1;1;Лицензия на СГУ https://lk.pangeo-gorizont.ru/#ticket/zoom/42362
+1142;Travinskaya.AA;"ООО ""ИК ""Хост""";23.06.2026;23.08.2026;87E7976E;1;2;Запрос лицензии для тестирования https://lk.pangeo-gorizont.ru/#ticket/zoom/42388
+1143;Travinskaya.AA;"ООО ""ТРАНСНЕФТЬЭЛЕКТРОСЕТЬСЕРВИС""";23.06.2026;23.07.2026;8F50AA31;1;2;Временная лицензия для обновления https://lk.pangeo-gorizont.ru/#ticket/zoom/42355
+1144;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СЕВЕР""";24.06.2026;31.08.9999;CB8D9070;1;2;Замена F72550C4 на CB8D9070 https://lk.pangeo-gorizont.ru/#ticket/zoom/42473
+1145;Travinskaya.AA;"АО ""ЧЕРНОМОРТРАНСНЕФТЬ""";24.06.2026;31.08.9999;22A2665D;1;2;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/42477
+1146;Travinskaya.AA;"ООО ""ТРАНСНЕФТЬ-ТЕХНОЛОГИИ""";24.06.2026;24.09.2026;FCB77CC1;1;2;Запрос временной лицензии для тестирования сервера https://lk.pangeo-gorizont.ru/#ticket/zoom/42446
+1147;Travinskaya.AA;"АО ""ГИПРОТРУБОПРОВОД""";29.06.2026;31.08.9999;34CA8235;1;2;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/42891
+1148;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СИБИРЬ""";29.06.2026;31.08.9999;6538A8B2;1;2;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/42760
+1149;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СИБИРЬ""";30.06.2026;31.08.9999;53026896;1;1;запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/42924
+1150;Travinskaya.AA;"АО ""ЧЕРНОМОРТРАНСНЕФТЬ""";30.06.2026;31.08.9999;D1D69C74;1;2;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/42936
+1151;Travinskaya.AA;"АО ""ГИПРОТРУБОПРОВОД""";01.07.2026;01.08.2026;E0D18ED3;1;1;Запрос временной лицензии для СГУ https://lk.pangeo-gorizont.ru/#ticket/zoom/43190
+1152;Travinskaya.AA;"ООО ""Пангео Горизонт""";01.07.2026;01.08.2026;F87C718A;1;1;тест
+1153;Travinskaya.AA;"АО ""ЧЕРНОМОРТРАНСНЕФТЬ""";02.07.2026;31.08.9999;22A2665D;1;2;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/43284
+1154;Travinskaya.AA;"АО ""ГИПРОТРУБОПРОВОД""";03.07.2026;31.08.9999;40A47C16;1;2;запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/43474
+1155;dikov.pv;"АО ""Интеграл-Аналитикс""";03.07.2026;03.01.2027;73D82200;1;1;-
+1156;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-ДИАСКАН""";03.07.2026;31.08.9999;EE17770C;3;6;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/43222
+1157;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-ДРУЖБА""";03.07.2026;31.08.9999;19F27065;1;2;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/43473
+1158;Travinskaya.AA;"АО ""ГИПРОТРУБОПРОВОД""";07.07.2026;31.08.9999;58A006C6, B58AE6AF, D3D0F82A;3;6;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/43606
+1159;Travinskaya.AA;"ООО ""ТРАНСНЕФТЬЭЛЕКТРОСЕТЬСЕРВИС""";07.07.2026;31.08.9999;331AC194;1;2;Запрос на перевыдачу из-за обновления https://lk.pangeo-gorizont.ru/#ticket/zoom/43636
+1160;Travinskaya.AA;"АО ""ТОМЗЭЛ""";08.07.2026;31.08.9999;9C5C0D0E;1;2;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/43649
+1161;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СИБИРЬ""";08.07.2026;31.08.9999;53026896;1;1;Запрос постоянной лицензии https://lk.pangeo-gorizont.ru/#ticket/zoom/43663
+1162;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СИБИРЬ""";08.07.2026;31.08.9999;49A233B5;1;2;запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/43741
+1163;Travinskaya.AA;"АО ""ГИПРОТРУБОПРОВОД""";10.07.2026;31.08.9999;E7276582, BF94EB19, FABB17D5;3;6;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/43899
+1164;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-ДРУЖБА""";10.07.2026;31.08.9999;1A007424;1;2;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/43875
+1165;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СИБИРЬ""";10.07.2026;31.08.9999;A4A78919;1;2;Запрос переброса с временной на постоянную лицензию https://lk.pangeo-gorizont.ru/#ticket/zoom/41283
+1166;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СИБИРЬ""";10.07.2026;31.08.9999;D37C495A;1;2;Запрос на перевыдачу с временной на постоянную https://lk.pangeo-gorizont.ru/#ticket/zoom/38761
+1167;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-СИБИРЬ""";13.07.2026;31.08.9999;983A7C9A, 6538A8B2, 53026896;3;6;повторная выдача из за некорректного отображения срока https://lk.pangeo-gorizont.ru/#ticket/zoom/43871
+1168;Travinskaya.AA;"АО ""ГИПРОТРУБОПРОВОД""";14.07.2026;31.08.9999;7FB21171;1;2;Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/44094
+1169;Travinskaya.AA;"АО ""ТРАНСНЕФТЬ-ВЕРХНЯЯ ВОЛГА""";14.07.2026;14.10.2026;B30E21AF;1;2;выдача временной лицензии https://lk.pangeo-gorizont.ru/#ticket/zoom/43904

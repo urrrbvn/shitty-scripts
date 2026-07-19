@@ -1,0 +1,563 @@
+{
+  "generated_at": "2026-07-17T13:24:48.657Z",
+  "mode": "DRY_RUN",
+  "statistics": {
+    "total_csv_records": 50,
+    "matched_licences": 41,
+    "not_found": 9,
+    "invalid_dates": 0,
+    "duplicate_hwids": 9,
+    "errors": 9
+  },
+  "duplicate_hwid_details": [
+    "22A2665D",
+    "D5E0C3D9",
+    "D7578FE8",
+    "8A9B64EC",
+    "8F50AA31",
+    "6538A8B2",
+    "53026896",
+    "F87C718A",
+    "73D82200"
+  ],
+  "updates": [
+    {
+      "licence_uuid": "60792ff2-1e3b-4e19-8265-1c9ee1019451",
+      "hwid": "A4A78919",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+      "csv_activation_date": "10.06.2026",
+      "new_activation_timestamp": 1781049600,
+      "new_activation_date": "2026-06-10",
+      "current_activation_date": "2026-05-28"
+    },
+    {
+      "licence_uuid": "a4f22147-2c0e-4bfc-9f5a-2586e8cda9a5",
+      "hwid": "D86EA592",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+      "csv_activation_date": "11.06.2026",
+      "new_activation_timestamp": 1781136000,
+      "new_activation_date": "2026-06-11",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "f92342d6-ce7a-4c8f-a769-09dd29b2b4a6",
+      "hwid": "2518A40E",
+      "name": "Travinskaya.AA",
+      "organisation": "ОАО \"РЖД\" ГВЦ",
+      "csv_activation_date": "15.06.2026",
+      "new_activation_timestamp": 1781481600,
+      "new_activation_date": "2026-06-15",
+      "current_activation_date": "2026-06-15"
+    },
+    {
+      "licence_uuid": "898a2c3a-925e-43cf-b0fe-99f39d5ed64c",
+      "hwid": "22A2665D",
+      "name": "Travinskaya.AA",
+      "organisation": "ООО \"ТРАНСНЕФТЬ-ДАЛЬНИЙ ВОСТОК\"",
+      "csv_activation_date": "15.06.2026",
+      "new_activation_timestamp": 1781481600,
+      "new_activation_date": "2026-06-15",
+      "current_activation_date": "2026-06-24"
+    },
+    {
+      "licence_uuid": "e4ba99fb-bb04-4241-906b-eaa6615d7be0",
+      "hwid": "FAA6845F",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-УРАЛ\"",
+      "csv_activation_date": "17.06.2026",
+      "new_activation_timestamp": 1781654400,
+      "new_activation_date": "2026-06-17",
+      "current_activation_date": "2026-06-17"
+    },
+    {
+      "licence_uuid": "82ff4f94-81af-4fb5-a3da-723cd844451e",
+      "hwid": "154D3B5E",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-УРАЛ\"",
+      "csv_activation_date": "17.06.2026",
+      "new_activation_timestamp": 1781654400,
+      "new_activation_date": "2026-06-17",
+      "current_activation_date": "2026-06-17"
+    },
+    {
+      "licence_uuid": "d64e3220-ca13-4936-ba4a-569a556ab130",
+      "hwid": "D5E0C3D9",
+      "name": "Travinskaya.AA",
+      "organisation": "ООО \"ТРАНСНЕФТЬ-ТЕХНОЛОГИИ\"",
+      "csv_activation_date": "17.06.2026",
+      "new_activation_timestamp": 1781654400,
+      "new_activation_date": "2026-06-17",
+      "current_activation_date": "2026-06-23"
+    },
+    {
+      "licence_uuid": "24e35647-602d-49df-812d-908905d9ae2f",
+      "hwid": "D7578FE8",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+      "csv_activation_date": "18.06.2026",
+      "new_activation_timestamp": 1781740800,
+      "new_activation_date": "2026-06-18",
+      "current_activation_date": "2026-06-24"
+    },
+    {
+      "licence_uuid": "a7fb7ab1-174b-4af0-8a58-804d6d585832",
+      "hwid": "76EDFBD2",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТОМЗЭЛ\"",
+      "csv_activation_date": "22.06.2026",
+      "new_activation_timestamp": 1782086400,
+      "new_activation_date": "2026-06-22",
+      "current_activation_date": "2026-06-24"
+    },
+    {
+      "licence_uuid": "722da8fc-e294-43ed-9ca8-d1b4f21f5246",
+      "hwid": "8A9B64EC",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-ДРУЖБА\"",
+      "csv_activation_date": "22.06.2026",
+      "new_activation_timestamp": 1782086400,
+      "new_activation_date": "2026-06-22",
+      "current_activation_date": "2026-06-24"
+    },
+    {
+      "licence_uuid": "117e1fc5-2945-4fd7-a8b0-4468f67e750f",
+      "hwid": "345B03E9",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-СЕВЕР\"",
+      "csv_activation_date": "22.06.2026",
+      "new_activation_timestamp": 1782086400,
+      "new_activation_date": "2026-06-22",
+      "current_activation_date": "2026-06-24"
+    },
+    {
+      "licence_uuid": "968ec3df-0976-4b9f-8406-edb7f8b457e7",
+      "hwid": "8C2BD419",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-ЗАПАДНАЯ СИБИРЬ\"",
+      "csv_activation_date": "23.06.2026",
+      "new_activation_timestamp": 1782172800,
+      "new_activation_date": "2026-06-23",
+      "current_activation_date": "2025-07-09"
+    },
+    {
+      "licence_uuid": "24e35647-602d-49df-812d-908905d9ae2f",
+      "hwid": "D7578FE8",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+      "csv_activation_date": "23.06.2026",
+      "new_activation_timestamp": 1782172800,
+      "new_activation_date": "2026-06-23",
+      "current_activation_date": "2026-06-24"
+    },
+    {
+      "licence_uuid": "24e35647-602d-49df-812d-908905d9ae2f",
+      "hwid": "D7578FE8",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+      "csv_activation_date": "23.06.2026",
+      "new_activation_timestamp": 1782172800,
+      "new_activation_date": "2026-06-23",
+      "current_activation_date": "2026-06-24"
+    },
+    {
+      "licence_uuid": "24e35647-602d-49df-812d-908905d9ae2f",
+      "hwid": "D7578FE8",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+      "csv_activation_date": "23.06.2026",
+      "new_activation_timestamp": 1782172800,
+      "new_activation_date": "2026-06-23",
+      "current_activation_date": "2026-06-24"
+    },
+    {
+      "licence_uuid": "a2fa91b0-6e06-4178-a2c6-509e60056bae",
+      "hwid": "5B88BBF6",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-УРАЛ\"",
+      "csv_activation_date": "23.06.2026",
+      "new_activation_timestamp": 1782172800,
+      "new_activation_date": "2026-06-23",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "d40582e2-1cab-4ec0-b5a0-8c2c1af58889",
+      "hwid": "87E7976E",
+      "name": "Travinskaya.AA",
+      "organisation": "ООО \"ИК \"Хост\"",
+      "csv_activation_date": "23.06.2026",
+      "new_activation_timestamp": 1782172800,
+      "new_activation_date": "2026-06-23",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "b08d3658-55e8-4647-9ac1-2f33bb9ac464",
+      "hwid": "8F50AA31",
+      "name": "Travinskaya.AA",
+      "organisation": "ООО \"ТРАНСНЕФТЬЭЛЕКТРОСЕТЬСЕРВИС\"",
+      "csv_activation_date": "23.06.2026",
+      "new_activation_timestamp": 1782172800,
+      "new_activation_date": "2026-06-23",
+      "current_activation_date": "2026-06-24"
+    },
+    {
+      "licence_uuid": "6274f89d-aa6b-461e-bc0a-f092f82d2c98",
+      "hwid": "CB8D9070",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-СЕВЕР\"",
+      "csv_activation_date": "24.06.2026",
+      "new_activation_timestamp": 1782259200,
+      "new_activation_date": "2026-06-24",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "898a2c3a-925e-43cf-b0fe-99f39d5ed64c",
+      "hwid": "22A2665D",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ЧЕРНОМОРТРАНСНЕФТЬ\"",
+      "csv_activation_date": "24.06.2026",
+      "new_activation_timestamp": 1782259200,
+      "new_activation_date": "2026-06-24",
+      "current_activation_date": "2026-06-24"
+    },
+    {
+      "licence_uuid": "590b0a0b-798e-428b-890d-a319ed99371a",
+      "hwid": "FCB77CC1",
+      "name": "Travinskaya.AA",
+      "organisation": "ООО \"ТРАНСНЕФТЬ-ТЕХНОЛОГИИ\"",
+      "csv_activation_date": "24.06.2026",
+      "new_activation_timestamp": 1782259200,
+      "new_activation_date": "2026-06-24",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "a61da274-beab-4e8b-9253-bed54dcc82f3",
+      "hwid": "34CA8235",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ГИПРОТРУБОПРОВОД\"",
+      "csv_activation_date": "29.06.2026",
+      "new_activation_timestamp": 1782691200,
+      "new_activation_date": "2026-06-29",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "a45287a0-78dd-4f51-ae0f-204d2bef561a",
+      "hwid": "6538A8B2",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+      "csv_activation_date": "29.06.2026",
+      "new_activation_timestamp": 1782691200,
+      "new_activation_date": "2026-06-29",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "a45287a0-78dd-4f51-ae0f-204d2bef561a",
+      "hwid": "53026896",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+      "csv_activation_date": "30.06.2026",
+      "new_activation_timestamp": 1782777600,
+      "new_activation_date": "2026-06-30",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "540343d6-75f9-473b-9495-bc6ed96ed680",
+      "hwid": "D1D69C74",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ЧЕРНОМОРТРАНСНЕФТЬ\"",
+      "csv_activation_date": "30.06.2026",
+      "new_activation_timestamp": 1782777600,
+      "new_activation_date": "2026-06-30",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "d6722f42-aa67-4743-be6e-a8d9a30dbf16",
+      "hwid": "E0D18ED3",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ГИПРОТРУБОПРОВОД\"",
+      "csv_activation_date": "01.07.2026",
+      "new_activation_timestamp": 1782864000,
+      "new_activation_date": "2026-07-01",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "1814df7d-cf18-4774-81ee-f3e726280cfb",
+      "hwid": "F87C718A",
+      "name": "Travinskaya.AA",
+      "organisation": "ООО \"Пангео Горизонт\"",
+      "csv_activation_date": "01.07.2026",
+      "new_activation_timestamp": 1782864000,
+      "new_activation_date": "2026-07-01",
+      "current_activation_date": "2025-05-19"
+    },
+    {
+      "licence_uuid": "898a2c3a-925e-43cf-b0fe-99f39d5ed64c",
+      "hwid": "22A2665D",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ЧЕРНОМОРТРАНСНЕФТЬ\"",
+      "csv_activation_date": "02.07.2026",
+      "new_activation_timestamp": 1782950400,
+      "new_activation_date": "2026-07-02",
+      "current_activation_date": "2026-06-24"
+    },
+    {
+      "licence_uuid": "088f5ccd-a14b-4b3a-9fa0-3df650f6ab7d",
+      "hwid": "40A47C16",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ГИПРОТРУБОПРОВОД\"",
+      "csv_activation_date": "03.07.2026",
+      "new_activation_timestamp": 1783036800,
+      "new_activation_date": "2026-07-03",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "4e780178-6907-4055-b6da-a3806c27c01f",
+      "hwid": "73D82200",
+      "name": "dikov.pv",
+      "organisation": "АО \"Интеграл-Аналитикс\"",
+      "csv_activation_date": "03.07.2026",
+      "new_activation_timestamp": 1783036800,
+      "new_activation_date": "2026-07-03",
+      "current_activation_date": "2025-12-29"
+    },
+    {
+      "licence_uuid": "c938f851-86d1-4f27-ae16-ed64c680b3cd",
+      "hwid": "EE17770C",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-ДИАСКАН\"",
+      "csv_activation_date": "03.07.2026",
+      "new_activation_timestamp": 1783036800,
+      "new_activation_date": "2026-07-03",
+      "current_activation_date": "2026-06-04"
+    },
+    {
+      "licence_uuid": "a184a0db-585e-4869-9c04-bc5f5537b6a0",
+      "hwid": "19F27065",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-ДРУЖБА\"",
+      "csv_activation_date": "03.07.2026",
+      "new_activation_timestamp": 1783036800,
+      "new_activation_date": "2026-07-03",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "6f8c3714-0090-4103-afe8-751e06721d93",
+      "hwid": "331AC194",
+      "name": "Travinskaya.AA",
+      "organisation": "ООО \"ТРАНСНЕФТЬЭЛЕКТРОСЕТЬСЕРВИС\"",
+      "csv_activation_date": "07.07.2026",
+      "new_activation_timestamp": 1783382400,
+      "new_activation_date": "2026-07-07",
+      "current_activation_date": "2023-03-27"
+    },
+    {
+      "licence_uuid": "5c4e47c4-644a-433d-a379-c75fdbd4ef08",
+      "hwid": "9C5C0D0E",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТОМЗЭЛ\"",
+      "csv_activation_date": "08.07.2026",
+      "new_activation_timestamp": 1783468800,
+      "new_activation_date": "2026-07-08",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "a45287a0-78dd-4f51-ae0f-204d2bef561a",
+      "hwid": "53026896",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+      "csv_activation_date": "08.07.2026",
+      "new_activation_timestamp": 1783468800,
+      "new_activation_date": "2026-07-08",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "c0756439-de73-46ff-9124-6923ac66f481",
+      "hwid": "49A233B5",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+      "csv_activation_date": "08.07.2026",
+      "new_activation_timestamp": 1783468800,
+      "new_activation_date": "2026-07-08",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "147fa71f-7183-4f9b-9b35-b60b289e7e6d",
+      "hwid": "1A007424",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-ДРУЖБА\"",
+      "csv_activation_date": "10.07.2026",
+      "new_activation_timestamp": 1783641600,
+      "new_activation_date": "2026-07-10",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "60792ff2-1e3b-4e19-8265-1c9ee1019451",
+      "hwid": "A4A78919",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+      "csv_activation_date": "10.07.2026",
+      "new_activation_timestamp": 1783641600,
+      "new_activation_date": "2026-07-10",
+      "current_activation_date": "2026-05-28"
+    },
+    {
+      "licence_uuid": "b4f24003-9b20-4044-84f6-80225b79fc4c",
+      "hwid": "D37C495A",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+      "csv_activation_date": "10.07.2026",
+      "new_activation_timestamp": 1783641600,
+      "new_activation_date": "2026-07-10",
+      "current_activation_date": "2026-05-18"
+    },
+    {
+      "licence_uuid": "6edfb624-ece0-4516-9a01-222abd07e881",
+      "hwid": "7FB21171",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ГИПРОТРУБОПРОВОД\"",
+      "csv_activation_date": "14.07.2026",
+      "new_activation_timestamp": 1783987200,
+      "new_activation_date": "2026-07-14",
+      "current_activation_date": "2026-07-17"
+    },
+    {
+      "licence_uuid": "98db861b-3421-4bd1-b3ae-184be443a115",
+      "hwid": "B30E21AF",
+      "name": "Travinskaya.AA",
+      "organisation": "АО \"ТРАНСНЕФТЬ-ВЕРХНЯЯ ВОЛГА\"",
+      "csv_activation_date": "14.07.2026",
+      "new_activation_timestamp": 1783987200,
+      "new_activation_date": "2026-07-14",
+      "current_activation_date": "2026-07-17"
+    }
+  ],
+  "errors": [
+    {
+      "row_data": {
+        "№": "1122",
+        "Фамилия": "Travinskaya.AA",
+        "Организация": "ООО \"Атлас\"",
+        "Дата генерации": "11.06.2026",
+        "Дата окончания": "11.09.2026",
+        "HWID": "D1C498DA, D4C4E2A4, A7068963",
+        "Серверы": "3",
+        "Ядра": "6",
+        "Комментарий": "Запрос временной лицензии для тестирования https://lk.pangeo-gorizont.ru/#ticket/zoom/41459"
+      },
+      "error": "No licence found for HWID: D1C498DA, D4C4E2A4, A7068963"
+    },
+    {
+      "row_data": {
+        "№": "1123",
+        "Фамилия": "Travinskaya.AA",
+        "Организация": "ООО \"ТРАНСНЕФТЬ-ТРУБОПРОВОДНАЯ СТРОИТЕЛЬНАЯ ДИРЕКЦИЯ\"",
+        "Дата генерации": "11.06.2026",
+        "Дата окончания": "31.07.2026",
+        "HWID": "71E0D28A, 8635B263, 1AFBC6ED",
+        "Серверы": "3",
+        "Ядра": "6",
+        "Комментарий": "Запрос временных лицензий https://lk.pangeo-gorizont.ru/#ticket/zoom/41399"
+      },
+      "error": "No licence found for HWID: 71E0D28A, 8635B263, 1AFBC6ED"
+    },
+    {
+      "row_data": {
+        "№": "1130",
+        "Фамилия": "Travinskaya.AA",
+        "Организация": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+        "Дата генерации": "19.06.2026",
+        "Дата окончания": "31.08.9999",
+        "HWID": "F57E48B6, 8A947053",
+        "Серверы": "2",
+        "Ядра": "4",
+        "Комментарий": "Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/42114"
+      },
+      "error": "No licence found for HWID: F57E48B6, 8A947053"
+    },
+    {
+      "row_data": {
+        "№": "1131",
+        "Фамилия": "Travinskaya.AA",
+        "Организация": "ООО \"ТРАНСНЕФТЬ-ДАЛЬНИЙ ВОСТОК\"",
+        "Дата генерации": "19.06.2026",
+        "Дата окончания": "31.07.2026",
+        "HWID": "22A2665D, 30486020",
+        "Серверы": "4",
+        "Ядра": "8",
+        "Комментарий": "22A2665D - 3 сервера, запрос временной лицензии https://lk.pangeo-gorizont.ru/#ticket/zoom/42101"
+      },
+      "error": "No licence found for HWID: 22A2665D, 30486020"
+    },
+    {
+      "row_data": {
+        "№": "1132",
+        "Фамилия": "Travinskaya.AA",
+        "Организация": "ООО \"ТРАНСНЕФТЬ-ТРУБОПРОВОДНАЯ СТРОИТЕЛЬНАЯ ДИРЕКЦИЯ\"",
+        "Дата генерации": "19.06.2026",
+        "Дата окончания": "31.08.9999",
+        "HWID": "71E0D28A, 8635B263, 1AFBC6ED, 305D796A",
+        "Серверы": "4",
+        "Ядра": "8",
+        "Комментарий": "Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/42109"
+      },
+      "error": "No licence found for HWID: 71E0D28A, 8635B263, 1AFBC6ED, 305D796A"
+    },
+    {
+      "row_data": {
+        "№": "1136",
+        "Фамилия": "Travinskaya.AA",
+        "Организация": "ПАО \"ТРАНСНЕФТЬ\"",
+        "Дата генерации": "22.06.2026",
+        "Дата окончания": "31.08.9999",
+        "HWID": "DB10897F, EE65EE45, 634266B2, 24141895, 5B770BC1, 1555F8E3, 7BB58AAF, C524869A, A5D7C681, 3B81EEAE, 52248A6B, 76D480E5, 0717A326, ECDB8FC5, E5E4FE10, CB42A25D, BF7FE3D6, 3310B86E, 5C82EF5E, A8DA337C, 66D5F284, 49F0EA84, 978E9233, B1B9E88B, DC0C0320, 2F703025",
+        "Серверы": "27",
+        "Ядра": "54",
+        "Комментарий": "DB10897F (2 шт), запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/42259"
+      },
+      "error": "No licence found for HWID: DB10897F, EE65EE45, 634266B2, 24141895, 5B770BC1, 1555F8E3, 7BB58AAF, C524869A, A5D7C681, 3B81EEAE, 52248A6B, 76D480E5, 0717A326, ECDB8FC5, E5E4FE10, CB42A25D, BF7FE3D6, 3310B86E, 5C82EF5E, A8DA337C, 66D5F284, 49F0EA84, 978E9233, B1B9E88B, DC0C0320, 2F703025"
+    },
+    {
+      "row_data": {
+        "№": "1158",
+        "Фамилия": "Travinskaya.AA",
+        "Организация": "АО \"ГИПРОТРУБОПРОВОД\"",
+        "Дата генерации": "07.07.2026",
+        "Дата окончания": "31.08.9999",
+        "HWID": "58A006C6, B58AE6AF, D3D0F82A",
+        "Серверы": "3",
+        "Ядра": "6",
+        "Комментарий": "Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/43606"
+      },
+      "error": "No licence found for HWID: 58A006C6, B58AE6AF, D3D0F82A"
+    },
+    {
+      "row_data": {
+        "№": "1163",
+        "Фамилия": "Travinskaya.AA",
+        "Организация": "АО \"ГИПРОТРУБОПРОВОД\"",
+        "Дата генерации": "10.07.2026",
+        "Дата окончания": "31.08.9999",
+        "HWID": "E7276582, BF94EB19, FABB17D5",
+        "Серверы": "3",
+        "Ядра": "6",
+        "Комментарий": "Запрос https://lk.pangeo-gorizont.ru/#ticket/zoom/43899"
+      },
+      "error": "No licence found for HWID: E7276582, BF94EB19, FABB17D5"
+    },
+    {
+      "row_data": {
+        "№": "1167",
+        "Фамилия": "Travinskaya.AA",
+        "Организация": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+        "Дата генерации": "13.07.2026",
+        "Дата окончания": "31.08.9999",
+        "HWID": "983A7C9A, 6538A8B2, 53026896",
+        "Серверы": "3",
+        "Ядра": "6",
+        "Комментарий": "повторная выдача из за некорректного отображения срока https://lk.pangeo-gorizont.ru/#ticket/zoom/43871"
+      },
+      "error": "No licence found for HWID: 983A7C9A, 6538A8B2, 53026896"
+    }
+  ]
+}

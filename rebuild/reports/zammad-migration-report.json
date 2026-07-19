@@ -1,0 +1,506 @@
+{
+  "generated_at": "2026-07-03T15:46:11.979Z",
+  "source": {
+    "dump": "cleanup/prod-pruned.sql",
+    "schema": "migrations-new/20260626140436_init.up.sql"
+  },
+  "config": {
+    "user_match_mode": "full_name",
+    "organization_match_mode": "exact",
+    "organization_resolve_map_path": "rebuild/organization-resolve-map.json",
+    "organization_resolve_map_count": 1,
+    "old_admin_uuid": "00000000-0000-0000-0000-000000000000",
+    "base_user_uuid": "00000000-0000-0000-0000-000000000000",
+    "zammad_admin_id": "16170"
+  },
+  "totals": {
+    "zammad_organizations": 270,
+    "zammad_users": 14975,
+    "zammad_users_used_for_matching": 373,
+    "zammad_users_ignored_for_matching": 14602,
+    "old_organizations": 90,
+    "output_organizations": 90,
+    "old_users": 0,
+    "output_users": 1,
+    "output": {
+      "organisations": 90,
+      "users": 1,
+      "licence15": 1108,
+      "descriptions": 741,
+      "hwid": 3164,
+      "licence20": 0,
+      "licence_vdis": 0,
+      "licence15_histories": 10
+    }
+  },
+  "blockers": [],
+  "warnings": [],
+  "organizations": {
+    "matched": [
+      {
+        "uuid": "78353532-6565-4451-8f2f-8fa9947435a0",
+        "name": "ООО «Пангео Радар»",
+        "external_id": "264"
+      },
+      {
+        "uuid": "75e653b5-46cf-4349-ba9f-80630e57269b",
+        "name": "ООО «РуБэкап»",
+        "external_id": "242"
+      },
+      {
+        "uuid": "1e91664c-30e3-4323-a096-f3e2d876f2b1",
+        "name": "«О-Си-Эс-Центр»",
+        "external_id": "133"
+      },
+      {
+        "uuid": "7b42244c-1be7-45dd-81af-b05a5046cf6e",
+        "name": "ООО «НТЦ СКОРЗ»",
+        "external_id": "121"
+      },
+      {
+        "uuid": "4f27ff54-9d83-40db-9223-fb843a3ff698",
+        "name": "ТФОМС Оренбургской области",
+        "external_id": "114"
+      },
+      {
+        "uuid": "a20395b2-060f-4334-beab-b36d314093c1",
+        "name": "Учебный центр \"ШИФТ\"",
+        "external_id": "269"
+      },
+      {
+        "uuid": "d038c18a-d86b-45ae-87f3-e8c3e312f0c4",
+        "name": "ООО «Бимэйстер Холдинг» ",
+        "external_id": "120"
+      },
+      {
+        "uuid": "fa553c10-b27d-45c4-8fc8-6431d8e216bf",
+        "name": "Университет ИТМО",
+        "external_id": "115"
+      },
+      {
+        "uuid": "78443b99-60bc-4f86-84ff-859c61234bc6",
+        "name": "АО «Монитор Электрик» ",
+        "external_id": "244"
+      },
+      {
+        "uuid": "426a3907-26c6-48ae-a0ec-1bcf68e7da9e",
+        "name": "ООО \"Промобит\" (BitBlaze)",
+        "external_id": "131"
+      },
+      {
+        "uuid": "673ad913-9267-4065-9388-fd885d2da437",
+        "name": "ООО «АРГО ТЕХНОЛОДЖИ ИСТ»",
+        "external_id": "258"
+      },
+      {
+        "uuid": "71fa6afa-ea8b-49c7-b810-618756493b8f",
+        "name": "ООО «Треолан»",
+        "external_id": "266"
+      },
+      {
+        "uuid": "b9353024-323d-424c-a7c6-9aec3d71146f",
+        "name": "ФГБУ \"НМИЦ АГП им. В.И. Кулакова\" Минздрава России",
+        "external_id": "85"
+      },
+      {
+        "uuid": "69970d74-e362-4cd0-854f-511595d318d2",
+        "name": "ООО «СХД БАУМ»",
+        "external_id": "265"
+      },
+      {
+        "uuid": "77adf000-40b3-4b43-902d-a1711b564aee",
+        "name": "ООО «АТ Груп»",
+        "external_id": "259"
+      },
+      {
+        "uuid": "d2d21ff6-94c4-45f7-adf1-db27eb974c9e",
+        "name": "ФГУП «Комбинат«Электрохимприбор»",
+        "external_id": "87"
+      },
+      {
+        "uuid": "162e0083-2bd3-4734-9175-7a3c2fc7f1a3",
+        "name": "ОС «ФГБУ «ВНИИР»",
+        "external_id": "267"
+      },
+      {
+        "uuid": "a8b6ffba-d215-4e4c-a98a-4636f2e15225",
+        "name": "АО «ВНИИЖТ»",
+        "external_id": "50"
+      },
+      {
+        "uuid": "8ead8ba2-f5ca-4b5b-a244-5fbe359fd633",
+        "name": "Министерство транспорта и дорожного хозяйства Липецкой области",
+        "external_id": "256"
+      },
+      {
+        "uuid": "a5767542-f6a4-403b-8e46-de5a2db3ff61",
+        "name": "Минцифры Ростовской области",
+        "external_id": "257"
+      },
+      {
+        "uuid": "7dcf1689-c8d0-4343-960a-6ec354e4e9cc",
+        "name": "ФГБУ \"НМИЦ хирургии им. А.В. Вишневского\" Минздрава России",
+        "external_id": "83"
+      },
+      {
+        "uuid": "810aec60-5602-4d9c-803e-6a59536382fe",
+        "name": "Самарский университет",
+        "external_id": "270"
+      },
+      {
+        "uuid": "fe459f0a-1dd8-4aed-b628-a2a13688266c",
+        "name": "Московский государственный университет геодезии и картографии",
+        "external_id": "255"
+      },
+      {
+        "uuid": "e7c3e515-f4a3-4b9a-9550-39e3ccb8cc51",
+        "name": "АО «К2 Интеграция»",
+        "external_id": "247"
+      },
+      {
+        "uuid": "8ee937d9-25e2-4252-bd56-4ab91a0b460e",
+        "name": "Министерство строительства и жилищно-коммунального хозяйства РФ",
+        "external_id": "11"
+      },
+      {
+        "uuid": "f7704cd2-2a4f-45b7-9a0f-d0cce3d1116c",
+        "name": "ФГУП «Росморпорт»",
+        "external_id": "93"
+      },
+      {
+        "uuid": "8bf60be0-78f7-4b9e-bad6-ce7792835670",
+        "name": "ООО \"ТРАНСНЕФТЬ-БАЛТИКА\"",
+        "external_id": "39"
+      },
+      {
+        "uuid": "ddd9d705-0cec-4842-816c-d2692d14722b",
+        "name": "ООО «МЕРЛИОН»",
+        "external_id": "71"
+      },
+      {
+        "uuid": "002d8d98-0230-4e11-8b37-4d202722199a",
+        "name": "ООО «ТехноПроект»",
+        "external_id": "116"
+      },
+      {
+        "uuid": "2bb4c023-4b0d-47a5-8adf-3ac9c90bae35",
+        "name": "ООО «Пангео Горизонт»",
+        "external_id": "123"
+      },
+      {
+        "uuid": "6ae875a9-0357-47fa-8af2-d1162fdf9ffa",
+        "name": "ООО \"ТРАНСНЕФТЬ-ДАЛЬНИЙ ВОСТОК\"",
+        "external_id": "76"
+      },
+      {
+        "uuid": "237cdd59-6e53-42f1-a3e3-c2d34ac8325b",
+        "name": "АО \"ТРАНСНЕФТЬ-ВЕРХНЯЯ ВОЛГА\"",
+        "external_id": "20"
+      },
+      {
+        "uuid": "4f3fbd77-9c91-4e34-b6eb-5169bad7b9ab",
+        "name": "АО «Связьтранснефть»",
+        "external_id": "18"
+      },
+      {
+        "uuid": "ac33e9b2-9959-4178-8b35-bd3d3e064a4e",
+        "name": "АО \"ТРАНСНЕФТЬ-ДРУЖБА\"",
+        "external_id": "22"
+      },
+      {
+        "uuid": "98fd0819-bddf-430b-b4f9-55a65a212022",
+        "name": "АО «Гипротрубопровод»",
+        "external_id": "88"
+      },
+      {
+        "uuid": "7234c1f1-b1d4-4af1-a1c0-3ba6ccaa6c28",
+        "name": "АО «Интеграл-Аналитикс»",
+        "external_id": "246"
+      },
+      {
+        "uuid": "c44a6195-afa6-4920-9fb5-543c8e112148",
+        "name": "ПАО «Транснефть»",
+        "external_id": "90"
+      },
+      {
+        "uuid": "5a3b8790-b9e2-4d6b-8559-f65f6ab1b84e",
+        "name": "ООО УРС «Сибнефтепровод»",
+        "external_id": "78"
+      },
+      {
+        "uuid": "fcbd76c0-571e-4e15-b9d8-a436bc95786f",
+        "name": "ООО «Тихорецк-Нафта»",
+        "external_id": "99"
+      },
+      {
+        "uuid": "ee2edb77-22c6-4843-98d2-6925893ba91b",
+        "name": "ООО «КНС ГРУПП»",
+        "external_id": "102"
+      },
+      {
+        "uuid": "581ca194-99cc-4914-b792-5e7049d92014",
+        "name": "АО «НИИАС»",
+        "external_id": "51"
+      },
+      {
+        "uuid": "93d2b007-ef86-4b2a-a0c8-bd190c454dc9",
+        "name": "АО «ТОМЗЭЛ»",
+        "external_id": "32"
+      },
+      {
+        "uuid": "ab951814-2627-4a56-b381-82b7bb3ca459",
+        "name": "АО «РЭД»",
+        "external_id": "254"
+      },
+      {
+        "uuid": "8fa89355-ee82-44f8-bf1c-8edc4f3486a8",
+        "name": "АО \"ТРАНСНЕФТЬ-ДИАСКАН\"",
+        "external_id": "21"
+      },
+      {
+        "uuid": "3e11112e-0f94-43c6-9c19-7f583b032ffd",
+        "name": "Министерство юстиции РФ",
+        "external_id": "243"
+      },
+      {
+        "uuid": "cdd878f3-62d3-442a-863a-b5f570bbf9cd",
+        "name": "ООО «Киберпротект»",
+        "external_id": "261"
+      },
+      {
+        "uuid": "919e835f-7d84-4828-baca-0d010be602a7",
+        "name": "ООО «БУЛАТ»",
+        "external_id": "122"
+      },
+      {
+        "uuid": "9420a254-9a45-4b56-9178-fbe9b7b14b8d",
+        "name": "АО «Ижавиа»",
+        "external_id": "129"
+      },
+      {
+        "uuid": "66b6db19-a169-4c78-a246-4e36bcd2ab22",
+        "name": "АО «Транссеть» ",
+        "external_id": "125"
+      },
+      {
+        "uuid": "96ed66ea-5151-48f4-801f-ceebf117af86",
+        "name": "Фонд Поддержки Международных Гуманитарных Проектов",
+        "external_id": "110"
+      },
+      {
+        "uuid": "5ab28567-1948-4d66-89ca-e1f50b91eab6",
+        "name": "ООО \"ТелекомСтройСервис\"",
+        "external_id": "75"
+      },
+      {
+        "uuid": "a496b6a9-b91e-4389-8f6e-f7adff3a5d3a",
+        "name": "АО \"Российские космические системы\"",
+        "external_id": "17"
+      },
+      {
+        "uuid": "2a8d2981-18bd-4e2a-9fef-e5f4e251e8b5",
+        "name": "ООО «Ред Софт»",
+        "external_id": "263"
+      },
+      {
+        "uuid": "ecbb277c-1112-4b8b-8f44-5754f35af16c",
+        "name": "ООО «ПК Аквариус»",
+        "external_id": "262"
+      },
+      {
+        "uuid": "edf7ec48-4817-47f9-9ce8-1d0d147b7292",
+        "name": "АО «Мосводоканал» ",
+        "external_id": "248"
+      },
+      {
+        "uuid": "74c664fe-0ef9-4903-9e35-2cb2c30745f1",
+        "name": "ООО \"ТРАНСНЕФТЬ-КОНСАЛТИНГ\"",
+        "external_id": "251"
+      },
+      {
+        "uuid": "b9c4504b-81a2-4be3-beda-4b2f805832f6",
+        "name": "АО «Рикор Электроникс»",
+        "external_id": "253"
+      },
+      {
+        "uuid": "ec8b80fa-28bf-4112-a41a-2e9bad6c74c1",
+        "name": "ООО «ДЕПО Электроникс»",
+        "external_id": "260"
+      },
+      {
+        "uuid": "e2ee9b63-61a8-47d3-908e-105f28814397",
+        "name": "АО «РТ-РЕГИСТРАТОР»",
+        "external_id": "249"
+      },
+      {
+        "uuid": "7e4cea35-62b2-4ccf-a202-64dc25ecfe10",
+        "name": "ЗАО «Орликов-5»",
+        "external_id": "252"
+      },
+      {
+        "uuid": "75950ac4-a6c6-4432-a3db-1350f0cdf0ce",
+        "name": "АО \"ТРАНСНЕФТЬ-СЕВЕР\"",
+        "external_id": "26"
+      },
+      {
+        "uuid": "3e98faca-d7a8-4df5-9975-43c36ea856b0",
+        "name": "АО \"ТРАНСНЕФТЬ-ПОДВОДСЕРВИС\"",
+        "external_id": "23"
+      },
+      {
+        "uuid": "ca753c70-5ba1-41fc-b2bf-0553ef8fa87f",
+        "name": "АНО ДПО «СофтЛайн Эдюкейшн»",
+        "external_id": "245"
+      },
+      {
+        "uuid": "5a3e2dff-367e-467a-b877-13901b90b457",
+        "name": "АО «Салют» ",
+        "external_id": "53"
+      },
+      {
+        "uuid": "0c9e7f52-ed4d-4ba7-9899-849fb223ecdd",
+        "name": "ФГБУ \"МНТК микрохирургии глаза\" им. С.Н. Федорова\" Минздрава России",
+        "external_id": "7"
+      },
+      {
+        "uuid": "6ba672a4-5a0a-47de-b002-c7a907a391a9",
+        "name": "АО «Черномортранснефть»",
+        "external_id": "30"
+      },
+      {
+        "uuid": "6f3bc1ef-18a2-42e7-8d3c-1ec01dd4da91",
+        "name": "ООО \"ТРАНСНЕФТЬ-СИНТЕЗ\"",
+        "external_id": "35"
+      },
+      {
+        "uuid": "2e497f2d-16a4-407e-86ad-71df9ebc6b4b",
+        "name": "ООО \"ТРАНСНЕФТЬ-ПОРТ ПРИМОРСК\"",
+        "external_id": "41"
+      },
+      {
+        "uuid": "97cf6575-ae3a-409b-aeba-adc6fd18a47c",
+        "name": "ФГАУ \"НМИЦ ЛРЦ\" Минздрава России",
+        "external_id": "268"
+      },
+      {
+        "uuid": "62825506-029c-470f-ad6b-623eb4bfc9a4",
+        "name": "ООО \"ТРАНСНЕФТЬ-ПОРТ КОЗЬМИНО\"",
+        "external_id": "104"
+      },
+      {
+        "uuid": "33576e6b-9e64-4b8c-92de-797d88a729bf",
+        "name": "ООО «Транснефть Надзор»",
+        "external_id": "77"
+      },
+      {
+        "uuid": "983b99a6-424e-4366-9662-bbfee98ad390",
+        "name": "АО \"ТРАНСНЕФТЬ-ПРИКАМЬЕ\"",
+        "external_id": "25"
+      },
+      {
+        "uuid": "fcf99094-30b6-455b-af85-71b203ee902f",
+        "name": "ООО «НИИ Транснефть»",
+        "external_id": "74"
+      },
+      {
+        "uuid": "605a2ec9-6df0-4eee-b69c-fbdd437bb61d",
+        "name": "ООО «ТранснефтьЭлектросетьСервис»",
+        "external_id": "44"
+      },
+      {
+        "uuid": "a80afd8d-4f1e-4d0c-a202-f3a5238b3b53",
+        "name": "АО \"ТРАНСНЕФТЬ-ЗАПАДНАЯ СИБИРЬ\"",
+        "external_id": "60"
+      },
+      {
+        "uuid": "3ad8a860-1264-48c9-82e9-06af3dc59e92",
+        "name": "АО \"ТРАНСНЕФТЬ-УРАЛ\"",
+        "external_id": "57"
+      },
+      {
+        "uuid": "49909ba8-d4d3-4506-8dd1-00fe80e1f7ee",
+        "name": "ООО «Транснефть Финанс»",
+        "external_id": "38"
+      },
+      {
+        "uuid": "5bd00760-2797-4443-8dc5-1b239a96d5f7",
+        "name": "АО \"ТРАНСНЕФТЬ-СИБИРЬ\"",
+        "external_id": "28"
+      },
+      {
+        "uuid": "254e915a-b9ab-4e6b-b479-1dfd8cd9aa34",
+        "name": "ООО \"ТРАНСНЕФТЬ-ТЕХНОЛОГИИ\"",
+        "external_id": "45"
+      },
+      {
+        "uuid": "4c618003-343d-44e0-918e-04d6a5ff4bf8",
+        "name": "ООО \"ТРАНСНЕФТЬ-ВОСТОК\"",
+        "external_id": "67"
+      },
+      {
+        "uuid": "23b9d22c-5624-432c-be4c-26c431c78013",
+        "name": "ОАО «РЖД»",
+        "external_id": "9"
+      },
+      {
+        "uuid": "0a6ad805-fcd3-4292-bdf3-f3434ebb97fe",
+        "name": "ПАО «Мосэнерго»",
+        "external_id": "250"
+      },
+      {
+        "uuid": "bb7af08c-f09f-4d82-bef9-ce6fb1e00abb",
+        "name": "АО «НПФ «Транснефть»",
+        "external_id": "16"
+      },
+      {
+        "uuid": "2d4edd22-87a2-4630-9132-70d0e5870d41",
+        "name": "АО \"ТРАНСНЕФТЬ-ТЕРМИНАЛ\"",
+        "external_id": "29"
+      },
+      {
+        "uuid": "eb741f39-1de0-42ab-86c7-ab143f6d1c0f",
+        "name": "ООО УК Транснефть Инвест",
+        "external_id": "46"
+      },
+      {
+        "uuid": "cf8e626c-e089-4105-bf3a-65399867c996",
+        "name": "Министерство иностранных дел РФ",
+        "external_id": "135"
+      },
+      {
+        "uuid": "1c322921-c7a5-440e-985a-d7e5b5915bcc",
+        "name": "АО \"ТРАНСНЕФТЬ-ПРИВОЛГА\"",
+        "external_id": "24"
+      },
+      {
+        "uuid": "a79670f8-ba4a-4e9b-ab72-bef078cd0300",
+        "name": "АО \"ТРАНСНЕФТЬ НЕФТЯНЫЕ НАСОСЫ\"",
+        "external_id": "19"
+      },
+      {
+        "uuid": "3bb5c2ae-d669-4dd1-b73c-160e6b57aebd",
+        "name": "ООО \"ТРАНСНЕФТЬ-ТРУБОПРОВОДНАЯ СТРОИТЕЛЬНАЯ ДИРЕКЦИЯ\"",
+        "external_id": "43"
+      }
+    ],
+    "manual_resolved": [
+      {
+        "uuid": "8fe346f3-b7a0-48f4-9f64-aaa6e1ef2254",
+        "name": "АО \"ТРАНСНЕФТЬ-СЕРВИС\"",
+        "external_id": "27",
+        "zammad_name": "АО \"ТРАНСНЕФТЬ-СЕРВИС\""
+      }
+    ],
+    "unmatched": [],
+    "duplicate_names": []
+  },
+  "users": {
+    "matched": [],
+    "fallback_to_admin": [],
+    "duplicate_keys": []
+  },
+  "references": {
+    "signed_by_rewrites": [],
+    "missing_organization_references": []
+  }
+}

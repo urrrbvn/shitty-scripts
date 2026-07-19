@@ -1,0 +1,15 @@
+{
+  "name": "make-zammad-db",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dump": "node dumps/dump-postgres-from-k8s.mjs --env .env",
+    "prune": "node cleanup/prune-dump-organisations.mjs --env .env",
+    "rebuild:plan": "node rebuild/build-zammad-db.mjs --env .env --plan-only",
+    "rebuild": "node rebuild/build-zammad-db.mjs --env .env",
+    "rebuild:raw:plan": "node rebuild/build-zammad-db.mjs --env .env --dump cleanup/prod-pruned.sql --plan-only",
+    "rebuild:raw": "node rebuild/build-zammad-db.mjs --env .env --dump cleanup/prod-pruned.sql --out rebuild/prod-zammad.sql",
+    "pipeline:plan": "npm run prune && npm run rebuild:plan",
+    "pipeline": "npm run prune && npm run rebuild"
+  }
+}

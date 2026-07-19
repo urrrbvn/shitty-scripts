@@ -1,0 +1,2 @@
+category,severity,type,table,row_uuid,uuid,old_uuid,new_uuid,organisation_uuid,external_id,name,email,match_key,reason,zammad_ids,message
+organization,info,organization_manual_resolved,,,8fe346f3-b7a0-48f4-9f64-aaa6e1ef2254,,,,27,"АО ""ТРАНСНЕФТЬ-СЕРВИС""",,,,,Organization was resolved by manual map
